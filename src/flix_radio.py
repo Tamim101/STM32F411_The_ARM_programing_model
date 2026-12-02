@@ -160,4 +160,4 @@ if __name__ == "__main__":
 
 
 
-# source flixenv/bin/activate   python3 flix_radio.pyr o
+# source flixenv/bin/activate   python3 flix_radio.py
